@@ -1,0 +1,2 @@
+[functions.instasave]
+verify_jwt = false
